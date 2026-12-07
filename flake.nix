@@ -38,6 +38,7 @@
         ./wazuh-agent.nix
         ./nextcloud.nix
         ./onlyoffice.nix
+        ./forejo.nix
 
         ({ config, pkgs, lib, ... }: {
           boot.kernelPackages = pkgs.linuxPackages; 

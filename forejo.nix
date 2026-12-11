@@ -35,8 +35,8 @@
       environment = {
         TZ = config.time.timeZone;
 
-        FORGEJO__server__DOMAIN = "git.example.com";
-        FORGEJO__server__ROOT_URL = "https://git.example.com";
+        FORGEJO__server__DOMAIN = "git.mesh.loranjennings.com";
+        FORGEJO__server__ROOT_URL = "https://git.mesh.loranjennings.com";
         FORGEJO__server__HTTP_ADDR = "0.0.0.0";
         FORGEJO__server__HTTP_PORT = "3000";
 

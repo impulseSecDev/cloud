@@ -37,7 +37,7 @@
 
         FORGEJO__server__DOMAIN = "git.mesh.loranjennings.com";
         FORGEJO__server__ROOT_URL = "https://git.mesh.loranjennings.com";
-        FORGEJO__server__HTTP_ADDR = "0.0.0.0";
+        FORGEJO__server__HTTP_ADDR = "127.3.0.1";
         FORGEJO__server__HTTP_PORT = "3000";
 
         FORGEJO__server__START_SSH_SERVER = "true";
@@ -51,7 +51,7 @@
 
         FORGEJO__security__INSTALL_LOCK = "true";
 
-        FORGEJO__service__DISABLE_REGISTRATION = "true";
+        FORGEJO__service__DISABLE_REGISTRATION = "false";
         FORGEJO__service__REQUIRE_SIGNIN_VIEW = "true";
 
         FORGEJO__session__COOKIE_SECURE = "true";

@@ -125,6 +125,33 @@
           '';
         };
       };
+
+      "git.mesh.loranjennings.com" = {
+        useACMEHost = "mesh.loranjennings.com";
+        forceSSL = true;
+        listen = [
+          { addr = "100.64.0.15"; port = 443; ssl = true; }
+        ];
+        locations."/" = {
+          proxyPass = "http://127.3.0.1:3000";
+          proxyWebsockets = true;
+          extraConfig = ''
+            client_max_body_size 512M;
+
+            proxy_connect_timeout 60s;
+            proxy_send_timeout 300s;
+            proxy_read_timeout 300s;
+
+            proxy_request_buffering off;
+            proxy_buffering off;
+
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header X-Forwarded-Proto $scheme;
+          '';
+        };
+      };
     };
   };
 

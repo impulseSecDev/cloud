@@ -1,16 +1,4 @@
 { config, pkgs, ... }: {
-  sops.secrets."nextcloud_admin_password" = {};
-
-  sops.templates."nextcloud_admin_pass_file.env" = {
-    content = ''
-      ${config.sops.placeholder."nextcloud_admin_password"}
-    '';
-    path = "/run/secrets/nextcloud_admin_pass_file.env";
-    mode = "0440";
-    owner = "nextcloud";
-    group = "nextcloud";
-  };
-
   services.nextcloud = {
     enable = true;
     package = pkgs.nextcloud35;
@@ -18,7 +6,6 @@
     hostName = "drive.mesh.loranjennings.com";
     database.createLocally = true;
     config = {
-      adminpassFile = config.sops.templates."nextcloud_admin_pass_file.env".path;
       dbtype = "pgsql";
     };
     settings = {

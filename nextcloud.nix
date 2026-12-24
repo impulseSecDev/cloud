@@ -18,7 +18,6 @@
     hostName = "drive.mesh.loranjennings.com";
     database.createLocally = true;
     config = {
-      adminuser = "nextcloudadmin";
       adminpassFile = config.sops.templates."nextcloud_admin_pass_file.env".path;
       dbtype = "pgsql";
     };

@@ -45,6 +45,7 @@
           "--health-cmd=true"
           "--network=immich-internal" 
         ];
+        pull = "always";
       };
 
       immich-machine-learning = {
@@ -56,6 +57,7 @@
           "--network=immich-internal"
           "--network-alias=immich-machine-learning"
         ];
+        pull = "always";
       };
 
       immich-redis = {
@@ -65,6 +67,7 @@
           "--network=immich-internal"
           "--network-alias=redis"
         ];
+        pull = "always";
       };
 
       immich-postgres = {
@@ -76,6 +79,7 @@
           "--network=immich-internal"
           "--network-alias=database"
         ];
+        pull = "always";
       };
     };
   };

@@ -39,6 +39,7 @@
         ./nextcloud.nix
         ./onlyoffice.nix
         ./forgejo.nix
+        ./docker-update-service.nix
 
         ({ config, pkgs, lib, ... }: {
           boot.kernelPackages = pkgs.linuxPackages; 

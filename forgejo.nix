@@ -52,7 +52,7 @@
         FORGEJO__security__INSTALL_LOCK = "true";
 
         FORGEJO__service__DISABLE_REGISTRATION = "false";
-        FORGEJO__service__REQUIRE_SIGNIN_VIEW = "true";
+        FORGEJO__service__REQUIRE_SIGNIN_VIEW = "false";
 
         FORGEJO__session__COOKIE_SECURE = "true";
 

@@ -158,6 +158,7 @@
 
   # Open the port specifically on the Tailscale interface
   networking.firewall.interfaces."tailscale0".allowedTCPPorts = [ 443 ];
+  networking.firewall.interfaces."wg1".allowedTCPPorts = [ 443 ];
   networking.firewall.interfaces."lo".allowedTCPPorts = [ 443 ];
   networking.firewall.interfaces."docker0".allowedTCPPorts = [ 80 ];
 }

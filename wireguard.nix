@@ -45,19 +45,19 @@
 
   sops.templates."wg1.conf" = {
     content = ''
-  │ │ │ [Interface]
-  │ │ │ PrivateKey = ${config.sops.placeholder."wg1_private_key"}
-  │ │ │ Address = 20.20.20.1/24
-  │ │ │
-  │ │ │ [Peer]
-  │ │ │ # Flash
-  │ │ │ PublicKey = Z/i9aidH4lJTs7zxHzHU/48GUZoL2Qc7Lgfw4I4jGTw=
-  │ │ │ AllowedIPs = ${config.sops.placeholder."wg1_flash_allowedips"}
-  │ │ │ Endpoint = ${config.sops.placeholder."wg1_flash_endpoint"}
-  │ │ │ PersistentKeepalive = 25
-  │ │ '';
-     path = "/run/secrets/wg1.conf";
-     mode = "0400";
+      [Interface]
+      PrivateKey = ${config.sops.placeholder."wg1_private_key"}
+      Address = 30.20.20.1/24
+
+      [Peer]
+      # Flash
+      PublicKey = Q1lTAl1G9BkGegMFhpM4ROTqO0t9kuMRmz4GW9JmkQE=
+      AllowedIPs = ${config.sops.placeholder."wg1_flash_allowedips"}
+      Endpoint = ${config.sops.placeholder."wg1_flash_endpoint"}
+      PersistentKeepalive = 25
+    '';
+    path = "/run/secrets/wg1.conf";
+    mode = "0400";
   };
 
 

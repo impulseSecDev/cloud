@@ -131,6 +131,7 @@
         forceSSL = true;
         listen = [
           { addr = "100.64.0.15"; port = 443; ssl = true; }
+          { addr = "20.20.20.2"; port = 443; ssl = true; }
         ];
         locations."/" = {
           proxyPass = "http://127.3.0.1:3000";
